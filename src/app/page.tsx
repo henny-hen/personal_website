@@ -5,20 +5,28 @@ import { LinksSection } from "@/components/links-section"
 
 const workItems: Item[] = [
   {
+    title: "Ericsson",
+    role: "Software Developer Intern",
+    period: "sep 2026 - present",
+    description:
+      "Developing company tools and migrating them to current framworks.",
+    href: "https://zaleos.net/es/",
+  },
+  {
+    title: "Zaleos",
+    role: "Software Engineer Intern",
+    period: "sep 2025 - feb 2026",
+    description:
+      "Delivering features in Java and Golang under the NGCS Call Location and Services team on a Linux-based environment.",
+    href: "https://zaleos.net/es/",
+  },
+  {
     title: "Axon Networks",
     role: "Software Engineer Intern",
     period: "jan 2025 - may 2025",
     description:
       "Optimizing and maintaining the company's internal platforms and products' algorithms, focusing on performance improvements, new features, and scalability.",
     href: "https://www.axon-networks.com/",
-  },
-  {
-    title: "Zaleos",
-    role: "Software Engineer Intern",
-    period: "sep 2025 - mar 2026",
-    description:
-      "Delivering features in Java and Golang under the NGCS Call Location and Services team on a Linux-based environment.",
-    href: "https://zaleos.net/es/",
   },
 ]
 

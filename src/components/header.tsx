@@ -15,8 +15,8 @@ export function Header() {
           Madrid, Spain
         </div>
         <div className="font-bold flex items-center gap-2 text-green-400">
-          <Megaphone className="w-4 h-4" />
-          Looking for a job!!
+          <Suitcase className="w-4 h-4" />
+          Ericsson
         </div>
       </div>
       <p className="leading-relaxed animate-fade-in-up text-white">

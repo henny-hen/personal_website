@@ -1,5 +1,5 @@
 import { ScrambleText } from "@/components/scramble-text"
-import { MapPin, Building2, Megaphone } from "lucide-react"
+import { MapPin, Building2, Suitcase } from "lucide-react"
 
 export function Header() {
   return (

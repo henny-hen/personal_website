@@ -1,5 +1,5 @@
 import { ScrambleText } from "@/components/scramble-text"
-import { MapPin, Building2, Suitcase } from "lucide-react"
+import { MapPin, Building2, BriefcaseBusiness } from "lucide-react"
 
 export function Header() {
   return (
@@ -15,7 +15,7 @@ export function Header() {
           Madrid, Spain
         </div>
         <div className="font-bold flex items-center gap-2 text-green-400">
-          <Suitcase className="w-4 h-4" />
+          <BriefcaseBusiness className="w-4 h-4" />
           Ericsson
         </div>
       </div>

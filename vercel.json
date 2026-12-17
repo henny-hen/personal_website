@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/koborebi", "destination": "/koborebi/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/koborebi/:path*", "destination": "https://koborebi-draft.vercel.app/:path*" }
+  ]
+}
